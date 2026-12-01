@@ -2214,9 +2214,8 @@ switch ( cmd ) {
 			addToStackLoop(mcTryStart, elementToRun, lcc,neu,lsm);
 			loopListXpath.add(neu);		
 						
-		} else if ( etE.getAttribute("select") != null ||  etE.getAttribute("select_file") != null) {
+		} else if ( etE.getAttribute("select") != null ||  etE.getAttribute("select_file") != null ||  etE.getAttribute("ps") != null) {
 			
-
 			LogConnectorLogic lcc = new LogConnectorLogic(logic_counter+".LoopXml");
 			
 			logic_counter++;

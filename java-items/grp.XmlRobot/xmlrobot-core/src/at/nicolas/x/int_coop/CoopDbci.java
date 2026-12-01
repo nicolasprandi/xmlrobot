@@ -182,10 +182,11 @@ public class CoopDbci  implements ITask, ICoop {
 		String idx = e.getAttributeValue("id");
 		if ( idx == null ) throw new LangException("task ["+tname+"] needs attribute @id");
 
-		String id_appx = null;
+		// 29.11.2026 np: das wird anscheinend nicht gebraucht, von id_appx auf id_appxxx umbenannt, hat keinen effekt die umbenennung
+		String id_appxxx = null;
 		if ( e.getAttribute("id_app") != null ) {
 			if ( e.getAttributeValue("id_app").trim().length() > 0 )
-				id_appx =  e.getAttributeValue("id_app");
+				id_appxxx =  e.getAttributeValue("id_app");
 		}		
 		url = e.getAttributeValue("url");
 		if ( url == null ) throw new LangException("task ["+tname+"] needs attribute @url");
